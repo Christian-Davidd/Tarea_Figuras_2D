@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{F48A1FDC-5EAF-44D3-A237-222FC8EC53D2}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>_2d_shapes</RootNamespace>
+    <AssemblyName>2d_shapes</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Controller\FiguraController.cs" />
+    <Compile Include="Model\Circulo_Figura.cs" />
+    <Compile Include="Model\Cometa_Figura.cs" />
+    <Compile Include="Model\Corazon_Figura.cs" />
+    <Compile Include="Model\Creciente_Figura.cs" />
+    <Compile Include="Model\Cruz_Figura.cs" />
+    <Compile Include="Model\Cuadrado_Figura.cs" />
+    <Compile Include="Model\Elipse_Figura.cs" />
+    <Compile Include="Model\Escaleno_Figura.cs" />
+    <Compile Include="Model\Estrella_Figura.cs" />
+    <Compile Include="Model\Factory.cs" />
+    <Compile Include="Model\Figura.cs" />
+    <Compile Include="Model\Hexagono_Figura.cs" />
+    <Compile Include="Model\Octagono_Figura.cs" />
+    <Compile Include="Model\Paralelogramo_Figura.cs" />
+    <Compile Include="Model\Pentagono_Figura.cs" />
+    <Compile Include="Model\Pie_Figura.cs" />
+    <Compile Include="Model\Rectangulo_Figura.cs" />
+    <Compile Include="Model\Rombo_Figura.cs" />
+    <Compile Include="Model\Semicirculo_Figura.cs" />
+    <Compile Include="Model\Trapecio_Figura.cs" />
+    <Compile Include="Model\Trebol_Figura.cs" />
+    <Compile Include="Model\Triangulo_Figura.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Views\frmCirculo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\frmCirculo.Designer.cs">
+      <DependentUpon>frmCirculo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\frmCometa.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\frmCometa.Designer.cs">
+      <DependentUpon>frmCometa.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\frmCorazon.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\frmCorazon.Designer.cs">
+      <DependentUpon>frmCorazon.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\frmCreciente.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\frmCreciente.Designer.cs">
+      <DependentUpon>frmCreciente.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\frmCruz.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\frmCruz.Designer.cs">
+      <DependentUpon>frmCruz.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\frmCuadrado.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\frmCuadrado.Designer.cs">
+      <DependentUpon>frmCuadrado.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\frmElipse.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\frmElipse.Designer.cs">
+      <DependentUpon>frmElipse.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\frmEscaleno.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\frmEscaleno.Designer.cs">
+      <DependentUpon>frmEscaleno.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\frmEstrella.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\frmEstrella.Designer.cs">
+      <DependentUpon>frmEstrella.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\frmHexagono.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\frmHexagono.Designer.cs">
+      <DependentUpon>frmHexagono.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\frmHome.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\frmHome.Designer.cs">
+      <DependentUpon>frmHome.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\frmOctagono.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\frmOctagono.Designer.cs">
+      <DependentUpon>frmOctagono.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\frmParalelogramo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\frmParalelogramo.Designer.cs">
+      <DependentUpon>frmParalelogramo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\frmPentagono.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\frmPentagono.Designer.cs">
+      <DependentUpon>frmPentagono.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\frmPie.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\frmPie.Designer.cs">
+      <DependentUpon>frmPie.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\frmRectangulo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\frmRectangulo.Designer.cs">
+      <DependentUpon>frmRectangulo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\frmRombo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\frmRombo.Designer.cs">
+      <DependentUpon>frmRombo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\frmSemicirculo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\frmSemicirculo.Designer.cs">
+      <DependentUpon>frmSemicirculo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\frmTrapecio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\frmTrapecio.Designer.cs">
+      <DependentUpon>frmTrapecio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\frmTrebol.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\frmTrebol.Designer.cs">
+      <DependentUpon>frmTrebol.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\frmTriangulo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\frmTriangulo.Designer.cs">
+      <DependentUpon>frmTriangulo.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Views\frmCirculo.resx">
+      <DependentUpon>frmCirculo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\frmCometa.resx">
+      <DependentUpon>frmCometa.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\frmCorazon.resx">
+      <DependentUpon>frmCorazon.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\frmCreciente.resx">
+      <DependentUpon>frmCreciente.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\frmCruz.resx">
+      <DependentUpon>frmCruz.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\frmCuadrado.resx">
+      <DependentUpon>frmCuadrado.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\frmElipse.resx">
+      <DependentUpon>frmElipse.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\frmEscaleno.resx">
+      <DependentUpon>frmEscaleno.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\frmEstrella.resx">
+      <DependentUpon>frmEstrella.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\frmHexagono.resx">
+      <DependentUpon>frmHexagono.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\frmHome.resx">
+      <DependentUpon>frmHome.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\frmOctagono.resx">
+      <DependentUpon>frmOctagono.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\frmParalelogramo.resx">
+      <DependentUpon>frmParalelogramo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\frmPentagono.resx">
+      <DependentUpon>frmPentagono.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\frmPie.resx">
+      <DependentUpon>frmPie.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\frmRectangulo.resx">
+      <DependentUpon>frmRectangulo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\frmRombo.resx">
+      <DependentUpon>frmRombo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\frmSemicirculo.resx">
+      <DependentUpon>frmSemicirculo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\frmTrapecio.resx">
+      <DependentUpon>frmTrapecio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\frmTrebol.resx">
+      <DependentUpon>frmTrebol.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\frmTriangulo.resx">
+      <DependentUpon>frmTriangulo.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
